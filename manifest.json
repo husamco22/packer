@@ -1,0 +1,14 @@
+{
+  "builds": [
+    {
+      "name": "ubuntu2404",
+      "builder_type": "azure-arm",
+      "build_time": 1785412675,
+      "files": null,
+      "artifact_id": "/subscriptions/43f9e402-1b8d-4ddb-9123-74de82d5b572/resourceGroups/EUSHUBImageMGMTRG/providers/Microsoft.Compute/images/ubuntu2404-hardened-q326",
+      "packer_run_uuid": "44c2b66c-ca3c-93b7-4850-962a92ec3fe3",
+      "custom_data": null
+    }
+  ],
+  "last_run_uuid": "44c2b66c-ca3c-93b7-4850-962a92ec3fe3"
+}
